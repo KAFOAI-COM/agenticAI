@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to build an MCP server in Python, from scratch, in 10 minutes</title>
+<meta name="description" content="Build an MCP server in Python with the official SDK: three working tools in about 30 lines, a test client, the full code and the stdio mistake to avoid.">
+<link rel="canonical" href="https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server.html">
+<link rel="alternate" hreflang="en" href="https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server.html">
+<link rel="alternate" hreflang="ar" href="https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server-ar.html">
+<link rel="alternate" hreflang="x-default" href="https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Agentic AI lessons">
+<meta property="og:title" content="How to build an MCP server in Python, from scratch, in 10 minutes">
+<meta property="og:description" content="Build an MCP server in Python with the official SDK: three working tools in about 30 lines, a test client, the full code and the stdio mistake to avoid.">
+<meta property="og:url" content="https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://i.ytimg.com/vi/TqbEIFeAzGw/hqdefault.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": [
+    "LearningResource",
+    "Article"
+   ],
+   "@id": "https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server.html#lesson",
+   "headline": "How to build an MCP server in Python, from scratch, in 10 minutes",
+   "name": "How to build an MCP server in Python, from scratch, in 10 minutes",
+   "description": "Build an MCP server in Python with the official SDK: three working tools in about 30 lines, a test client, the full code and the stdio mistake to avoid.",
+   "url": "https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server.html",
+   "inLanguage": "en",
+   "isAccessibleForFree": true,
+   "learningResourceType": "Lesson",
+   "teaches": [
+    "What MCP (Model Context Protocol) is: an open standard that lets an AI assistant connect to tools and data outside itself.",
+    "How to set up a clean Python project and install the official SDK.",
+    "How to write a server with three tools: greet, add and current_time.",
+    "How to test it with a client that connects, lists the tools and calls each one."
+   ],
+   "datePublished": "2026-12-28",
+   "dateModified": "2026-12-28",
+   "image": "https://i.ytimg.com/vi/TqbEIFeAzGw/hqdefault.jpg",
+   "author": {
+    "@type": "Person",
+    "name": "Dr. Basel Magableh",
+    "jobTitle": "Senior Lecturer in Computing",
+    "affiliation": {
+     "@type": "CollegeOrUniversity",
+     "name": "Technological University Dublin"
+    },
+    "url": "https://www.youtube.com/@LearnAgenticAI-Baz"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Agentic AI",
+    "url": "https://www.youtube.com/@LearnAgenticAI-Baz"
+   },
+   "video": {
+    "@id": "https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server.html#video"
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server.html#video",
+   "name": "How to Build an MCP Server in 10 Minutes",
+   "description": "Build an MCP server in Python with the official SDK: three working tools in about 30 lines, a test client, the full code and the stdio mistake to avoid.",
+   "thumbnailUrl": "https://i.ytimg.com/vi/TqbEIFeAzGw/hqdefault.jpg",
+   "uploadDate": "2026-12-24T00:58:04Z",
+   "duration": "PT8M49S",
+   "inLanguage": "en",
+   "url": "https://www.youtube.com/watch?v=TqbEIFeAzGw",
+   "embedUrl": "https://www.youtube.com/embed/TqbEIFeAzGw"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server.html#faq",
+   "inLanguage": "en",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is an MCP server?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is a small program that offers tools or data to an AI assistant through the Model Context Protocol. The assistant can list the tools and call them."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between an AI agent and MCP?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "An AI agent is a model that works towards a goal using tools. MCP is a standard way to connect those tools. An agent can use many MCP servers."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to pay to build an MCP server?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The code in this lesson runs on your own computer with Python and the free, official SDK."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does my MCP server not connect?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "First look for a print() in a stdio server, because anything extra on standard output can break the messages. Then check that the client starts the server with the same Python environment where you installed mcp."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Agentic AI lessons",
+     "item": "https://kafoai-com.github.io/agenticAI/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "How to build an MCP server in Python, from scratch, in 10 minutes",
+     "item": "https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+:root{--bg:#0b1220;--card:#121c31;--line:#2a3a5f;--text:#f3efe6;--soft:#b4c2dd;--gold:#e8c574}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic","Geeza Pro",Tahoma,sans-serif}
+[dir=rtl] body{line-height:1.95}
+main,header,footer{max-width:800px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;gap:16px;padding-top:20px;padding-bottom:20px}
+a{color:var(--gold)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1{font-size:clamp(1.65rem,5vw,2.3rem);line-height:1.3;margin:.3em 0 .5em;text-wrap:balance}
+h2{font-size:1.35rem;color:var(--gold);margin:2em 0 .6em}
+h3{font-size:1.05rem;margin:1.4em 0 .4em}
+.crumb,.meta,.soft{color:var(--soft);font-size:.95rem}
+.answer,.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px}
+.answer h2{margin:0 0 .3em;font-size:1.1rem}.answer p,.note p{margin:0}
+.player{aspect-ratio:16/9;margin:24px 0 8px}.player.tall{aspect-ratio:9/16;max-width:320px;margin-inline:auto}
+.player iframe{width:100%;height:100%;border:0;border-radius:12px;background:#000}
+li{margin:.35em 0}
+.block{position:relative;margin:.4em 0 1.2em}
+pre{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:52px 18px 18px;overflow-x:auto;font:.95rem/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+pre.prompt{white-space:pre-wrap;font:inherit}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.93em;overflow-wrap:anywhere}
+button{position:absolute;top:8px;inset-inline-end:8px;min-height:36px;padding:4px 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:.9rem;cursor:pointer}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:520px}
+th,td{text-align:start;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}th{color:var(--gold)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:12px 0}.card h3{margin:0 0 .3em}.card p{margin:.2em 0}
+footer{margin-top:56px;padding-top:20px;padding-bottom:40px;border-top:1px solid var(--line);color:var(--soft);font-size:.95rem}
+</style>
+</head>
+
+<body>
+<header><a href="../index.html">Agentic AI lessons</a><a href="../mcp/how-to-build-an-mcp-server-ar.html" hreflang="ar" lang="ar">العربية</a></header>
+<main>
+<p class="crumb"><a href="../index.html#mcp">MCP</a></p>
+<h1>How to build an MCP server in Python, from scratch, in 10 minutes</h1>
+<div class="answer"><h2>Short answer</h2><p>Install the official MCP Python SDK, create a FastMCP server, put <code>@mcp.tool()</code> above a normal Python function, and run it over stdio. The full example below has three tools in about 30 lines, plus a test client that proves it works.</p></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/TqbEIFeAzGw" title="How to Build an MCP Server in 10 Minutes" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+<p class="meta"><a href="https://www.youtube.com/watch?v=TqbEIFeAzGw">Watch on YouTube</a> · 8:49</p>
+<h2>What you will learn</h2>
+<ul>
+<li>What MCP (Model Context Protocol) is: an open standard that lets an AI assistant connect to tools and data outside itself.</li>
+<li>How to set up a clean Python project and install the official SDK.</li>
+<li>How to write a server with three tools: <code>greet</code>, <code>add</code> and <code>current_time</code>.</li>
+<li>How to test it with a client that connects, lists the tools and calls each one.</li>
+</ul>
+<h2>Steps</h2>
+<ol>
+<li><strong>Get the project.</strong> Clone the demo code, create a virtual environment and install the SDK. The commands are below.</li>
+<li><strong>Create the server.</strong> <code>FastMCP("my-first-server")</code> gives your server the name that clients will see.</li>
+<li><strong>Add the tools.</strong> Each tool is a Python function with <code>@mcp.tool()</code> above it. The type hints and the docstring tell the AI assistant how to use it.</li>
+<li><strong>Run it over stdio.</strong> <code>mcp.run(transport="stdio")</code> is the usual choice for a tool on your own computer.</li>
+<li><strong>Test it.</strong> Run <code>python test_client.py</code>. It does the handshake, lists three tools and calls each one.</li>
+</ol>
+<h2>Code</h2>
+<h3>Set up and test</h3>
+<div class="block" dir="ltr"><button type="button" data-done="Copied">Copy</button><pre class="code">git clone https://github.com/baz2024/mcp-server-demo
+cd mcp-server-demo
+python3 -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install &quot;mcp&lt;2&quot;
+python test_client.py</pre></div>
+<h3>server.py</h3>
+<div class="block" dir="ltr"><button type="button" data-done="Copied">Copy</button><pre class="code">from datetime import datetime
+
+from mcp.server.fastmcp import FastMCP
+
+mcp = FastMCP(&quot;my-first-server&quot;)
+
+
+@mcp.tool()
+def greet(name: str) -&gt; str:
+    &quot;&quot;&quot;Say hello to someone by name.&quot;&quot;&quot;
+    return f&quot;Hello, {name}! Welcome to the world of MCP.&quot;
+
+
+@mcp.tool()
+def add(a: int, b: int) -&gt; int:
+    &quot;&quot;&quot;Add two numbers together.&quot;&quot;&quot;
+    return a + b
+
+
+@mcp.tool()
+def current_time() -&gt; str:
+    &quot;&quot;&quot;Get the current date and time on this computer.&quot;&quot;&quot;
+    return datetime.now().strftime(&quot;%A %d %B %Y, %H:%M:%S&quot;)
+
+
+if __name__ == &quot;__main__&quot;:
+    mcp.run(transport=&quot;stdio&quot;)</pre></div>
+<h2>Keep in mind</h2>
+<div class="note"><p><strong>Do not print to standard output in a stdio server.</strong> The server uses standard output to talk to its client, so a stray <code>print()</code> can break the connection. Write logs to standard error instead. The <a href="https://modelcontextprotocol.io/docs/develop/build-server">official MCP guide</a> gives the same warning. This lesson uses version 1 of the SDK (<code>mcp&lt;2</code>), because version 2 renames FastMCP. The official guide now uses version 2, so its code looks a little different.</p></div>
+<h2>Questions and answers</h2>
+<h3>What is an MCP server?</h3>
+<p>It is a small program that offers tools or data to an AI assistant through the Model Context Protocol. The assistant can list the tools and call them.</p>
+<h3>What is the difference between an AI agent and MCP?</h3>
+<p>An AI agent is a model that works towards a goal using tools. MCP is a standard way to connect those tools. An agent can use many MCP servers.</p>
+<h3>Do I need to pay to build an MCP server?</h3>
+<p>No. The code in this lesson runs on your own computer with Python and the free, official SDK.</p>
+<h3>Why does my MCP server not connect?</h3>
+<p>First look for a <code>print()</code> in a stdio server, because anything extra on standard output can break the messages. Then check that the client starts the server with the same Python environment where you installed <code>mcp</code>.</p>
+<h2>Sources and links</h2>
+<ul>
+<li><a href="https://github.com/baz2024/mcp-server-demo">Full code on GitHub</a></li>
+<li><a href="https://modelcontextprotocol.io/docs/develop/build-server">Official MCP guide: build a server</a></li>
+</ul>
+<h2>About this lesson</h2>
+<p>This is an independent lesson. The demo code was run again on 28 December 2026 with version 1.30.0 of the MCP Python SDK: the handshake worked and all three tools answered.</p>
+<h2>More lessons</h2>
+<ul>
+<li><a href="../employ-your-ai/can-an-ai-agent-lie.html">Can an AI agent lie? A real test, and the rule that protects you</a></li>
+<li><a href="../employ-your-ai/ai-agent-for-small-business.html">What is an AI agent? A small business test with four tasks and four traps</a></li>
+<li><a href="../ai-agent-tools/chatgpt-skydive.html">How to use ChatGPT Skydive on Mac and Windows, step by step</a></li>
+</ul>
+</main>
+<footer>
+<p>Dr. Basel Magableh, Senior Lecturer in Computing, TU Dublin. <a href="https://www.youtube.com/@LearnAgenticAI-Baz">Agentic AI on YouTube</a>.</p>
+<p>Updated 28 December 2026</p>
+</footer>
+<script>document.querySelectorAll('.block button').forEach(function(b){b.addEventListener('click',function(){
+var t=b.parentNode.querySelector('pre').textContent,l=b.textContent;
+navigator.clipboard.writeText(t).then(function(){b.textContent=b.dataset.done;setTimeout(function(){b.textContent=l},1600)})})});</script>
+</body>
+</html>

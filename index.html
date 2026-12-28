@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI agent lessons in English and Arabic: agents, MCP and tools</title>
+<meta name="description" content="Free AI agent lessons by Dr. Basel Magableh: what an AI agent is, how to test one, how to build an MCP server, with prompts and code to copy.">
+<link rel="canonical" href="https://kafoai-com.github.io/agenticAI/">
+<link rel="alternate" hreflang="en" href="https://kafoai-com.github.io/agenticAI/">
+<link rel="alternate" hreflang="ar" href="https://kafoai-com.github.io/agenticAI/index-ar.html">
+<link rel="alternate" hreflang="x-default" href="https://kafoai-com.github.io/agenticAI/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agentic AI lessons">
+<meta property="og:title" content="AI agent lessons in English and Arabic: agents, MCP and tools">
+<meta property="og:description" content="Free AI agent lessons by Dr. Basel Magableh: what an AI agent is, how to test one, how to build an MCP server, with prompts and code to copy.">
+<meta property="og:url" content="https://kafoai-com.github.io/agenticAI/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://kafoai-com.github.io/agenticAI/#site",
+   "name": "Agentic AI lessons",
+   "url": "https://kafoai-com.github.io/agenticAI/",
+   "inLanguage": "en",
+   "description": "Free AI agent lessons by Dr. Basel Magableh: what an AI agent is, how to test one, how to build an MCP server, with prompts and code to copy."
+  },
+  {
+   "@type": "ItemList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Can an AI agent lie? A real test, and the rule that protects you",
+     "url": "https://kafoai-com.github.io/agenticAI/employ-your-ai/can-an-ai-agent-lie.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "What is an AI agent? A small business test with four tasks and four traps",
+     "url": "https://kafoai-com.github.io/agenticAI/employ-your-ai/ai-agent-for-small-business.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "How to build an MCP server in Python, from scratch, in 10 minutes",
+     "url": "https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "How to use ChatGPT Skydive on Mac and Windows, step by step",
+     "url": "https://kafoai-com.github.io/agenticAI/ai-agent-tools/chatgpt-skydive.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+:root{--bg:#0b1220;--card:#121c31;--line:#2a3a5f;--text:#f3efe6;--soft:#b4c2dd;--gold:#e8c574}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic","Geeza Pro",Tahoma,sans-serif}
+[dir=rtl] body{line-height:1.95}
+main,header,footer{max-width:800px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;gap:16px;padding-top:20px;padding-bottom:20px}
+a{color:var(--gold)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1{font-size:clamp(1.65rem,5vw,2.3rem);line-height:1.3;margin:.3em 0 .5em;text-wrap:balance}
+h2{font-size:1.35rem;color:var(--gold);margin:2em 0 .6em}
+h3{font-size:1.05rem;margin:1.4em 0 .4em}
+.crumb,.meta,.soft{color:var(--soft);font-size:.95rem}
+.answer,.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px}
+.answer h2{margin:0 0 .3em;font-size:1.1rem}.answer p,.note p{margin:0}
+.player{aspect-ratio:16/9;margin:24px 0 8px}.player.tall{aspect-ratio:9/16;max-width:320px;margin-inline:auto}
+.player iframe{width:100%;height:100%;border:0;border-radius:12px;background:#000}
+li{margin:.35em 0}
+.block{position:relative;margin:.4em 0 1.2em}
+pre{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:52px 18px 18px;overflow-x:auto;font:.95rem/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+pre.prompt{white-space:pre-wrap;font:inherit}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.93em;overflow-wrap:anywhere}
+button{position:absolute;top:8px;inset-inline-end:8px;min-height:36px;padding:4px 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:.9rem;cursor:pointer}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:520px}
+th,td{text-align:start;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}th{color:var(--gold)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:12px 0}.card h3{margin:0 0 .3em}.card p{margin:.2em 0}
+footer{margin-top:56px;padding-top:20px;padding-bottom:40px;border-top:1px solid var(--line);color:var(--soft);font-size:.95rem}
+</style>
+</head>
+
+<body>
+<header><span>Agentic AI lessons</span><a href="index-ar.html" hreflang="ar" lang="ar">العربية</a></header>
+<main>
+<h1>Learn AI agents by giving them real work</h1>
+<p>Short, free lessons from the Agentic AI channel. Each page has the video, the steps, and the prompts or code to copy.</p>
+<section id="employ-your-ai">
+<h2>Employ Your AI</h2>
+<p class="soft">Give an AI agent a real job, then test it before you trust it.</p>
+<div class="card"><h3><a href="employ-your-ai/can-an-ai-agent-lie.html">Can an AI agent lie? A real test, and the rule that protects you</a></h3><p>We ordered an AI agent to lie to a follower. It wrote the lie. See what stopped it, and copy one sentence that tells your agent not to guess.</p><p class="meta">4:19</p></div>
+<div class="card"><h3><a href="employ-your-ai/ai-agent-for-small-business.html">What is an AI agent? A small business test with four tasks and four traps</a></h3><p>AI agent vs chatbot in simple terms, then a real test in a café: four tasks, four traps and the prompts to copy for your own small business.</p><p class="meta">14:03</p></div>
+</section>
+<section id="mcp">
+<h2>MCP</h2>
+<p class="soft">Connect AI assistants to your own tools with the Model Context Protocol.</p>
+<div class="card"><h3><a href="mcp/how-to-build-an-mcp-server.html">How to build an MCP server in Python, from scratch, in 10 minutes</a></h3><p>Build an MCP server in Python with the official SDK: three working tools in about 30 lines, a test client, the full code and the stdio mistake to avoid.</p><p class="meta">8:49</p></div>
+</section>
+<section id="ai-agent-tools">
+<h2>AI agent tools</h2>
+<p class="soft">Short guides to tools that do the work on your computer.</p>
+<div class="card"><h3><a href="ai-agent-tools/chatgpt-skydive.html">How to use ChatGPT Skydive on Mac and Windows, step by step</a></h3><p>What ChatGPT Skydive is, where to find it, who can use it, how to give it permission and how to stop it. The video is in Arabic; the guide is in English.</p><p class="meta">1:42 · Video in Arabic</p></div>
+</section>
+</main>
+<footer>
+<p>Dr. Basel Magableh, Senior Lecturer in Computing, TU Dublin. <a href="https://www.youtube.com/@LearnAgenticAI-Baz">Agentic AI on YouTube</a>.</p>
+<p>Updated 28 December 2026</p>
+</footer>
+</body>
+</html>

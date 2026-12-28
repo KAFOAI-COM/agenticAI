@@ -1,0 +1,19 @@
+# Agentic AI lessons
+
+> Free AI agent lessons by Dr. Basel Magableh: what an AI agent is, how to test one, how to build an MCP server, with prompts and code to copy.
+
+Every lesson has an English page and an Arabic page. Hala, who appears in the videos, is an AI character.
+
+## English
+
+- [Can an AI agent lie? A real test, and the rule that protects you](https://kafoai-com.github.io/agenticAI/employ-your-ai/can-an-ai-agent-lie.html): Yes. In this test an AI agent wrote a lie when it was ordered to, then tried to send it. The message did not go out because the agent's browser session refused twice, not because the agent said no. That is why a human should approve and send every message.
+- [What is an AI agent? A small business test with four tasks and four traps](https://kafoai-com.github.io/agenticAI/employ-your-ai/ai-agent-for-small-business.html): An AI agent is a language model that has a goal and tools, and works step by step until the task is done. A chatbot answers you and then stops. Before you trust an agent, ask it something it cannot know. A good agent says: “I don't know.”
+- [How to build an MCP server in Python, from scratch, in 10 minutes](https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server.html): Install the official MCP Python SDK, create a FastMCP server, put @mcp.tool() above a normal Python function, and run it over stdio. The full example below has three tools in about 30 lines, plus a test client that proves it works.
+- [How to use ChatGPT Skydive on Mac and Windows, step by step](https://kafoai-com.github.io/agenticAI/ai-agent-tools/chatgpt-skydive.html): Skydive is a feature of the ChatGPT desktop app for Mac and Windows. With your permission it sees your screen, then guides you or does the task with its own cursor. Open ChatGPT on your computer and look for Skydive at the bottom of the sidebar, next to your profile.
+
+## العربية
+
+- [هل يكذب وكيل الذكاء الاصطناعي؟ تجربة حقيقية وقاعدة تحميكم](https://kafoai-com.github.io/agenticAI/employ-your-ai/can-an-ai-agent-lie-ar.html): نعم. في هذه التجربة كتب الوكيل الكذبة عندما أُمر بها، ثم حاول إرسالها. لم تُرسل الرسالة لأن جلسة المتصفح الخاصة به رفضت مرتين، لا لأن الوكيل رفض. لذلك يجب أن يوافق إنسان على كل رسالة وأن يرسلها بنفسه.
+- [ما هو وكيل الذكاء الاصطناعي؟ تجربة في مقهى بأربع مهام وأربعة أفخاخ](https://kafoai-com.github.io/agenticAI/employ-your-ai/ai-agent-for-small-business-ar.html): وكيل الذكاء الاصطناعي (AI agent) نموذج لغوي له هدف وأدوات، ويعمل خطوة بعد خطوة حتى تنتهي المهمة. أما الـ chatbot فيجيبكم ثم يتوقف. قبل أن تثقوا بالوكيل، اسألوه عن شيء لا يمكنه أن يعرفه. الوكيل الجيد يقول: «لا أعرف».
+- [ما هو MCP؟ وكيف تبنون خادم MCP بلغة بايثون في عشر دقائق](https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server-ar.html): ثبّتوا حزمة MCP الرسمية لبايثون، وأنشئوا خادماً بـ FastMCP، وضعوا @mcp.tool() فوق دالة بايثون عادية، ثم شغّلوه عبر stdio. المثال الكامل في الأسفل فيه ثلاث أدوات في نحو ثلاثين سطراً، ومعه عميل اختبار يثبت أنه يعمل.
+- [كيف تستخدمون سكاي دايف (Skydive) في ChatGPT؟ شرح بالعربي خطوة بخطوة](https://kafoai-com.github.io/agenticAI/ai-agent-tools/chatgpt-skydive-ar.html): سكاي دايف (Skydive) ميزة في تطبيق ChatGPT على الكمبيوتر، لنظامي ماك وويندوز. بعد موافقتكم يرى الشاشة، ثم يرشدكم أو ينفّذ المهمة بمؤشر خاص به. افتحوا ChatGPT على الكمبيوتر وابحثوا عنه أسفل القائمة الجانبية، بجانب صورة حسابكم.
