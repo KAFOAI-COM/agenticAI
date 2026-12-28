@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ما هو MCP؟ وكيف تبنون خادم MCP بلغة بايثون في عشر دقائق</title>
+<meta name="description" content="ابنوا خادم MCP بلغة بايثون وبالحزمة الرسمية: ثلاث أدوات في نحو ثلاثين سطراً، وعميل اختبار، والكود الكامل، والخطأ الذي يجب تجنّبه مع stdio.">
+<link rel="canonical" href="https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server-ar.html">
+<link rel="alternate" hreflang="en" href="https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server.html">
+<link rel="alternate" hreflang="ar" href="https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server-ar.html">
+<link rel="alternate" hreflang="x-default" href="https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="دروس Agentic AI">
+<meta property="og:title" content="ما هو MCP؟ وكيف تبنون خادم MCP بلغة بايثون في عشر دقائق">
+<meta property="og:description" content="ابنوا خادم MCP بلغة بايثون وبالحزمة الرسمية: ثلاث أدوات في نحو ثلاثين سطراً، وعميل اختبار، والكود الكامل، والخطأ الذي يجب تجنّبه مع stdio.">
+<meta property="og:url" content="https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server-ar.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://i.ytimg.com/vi/rJ5SpJd7m5M/hqdefault.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": [
+    "LearningResource",
+    "Article"
+   ],
+   "@id": "https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server-ar.html#lesson",
+   "headline": "ما هو MCP؟ وكيف تبنون خادم MCP بلغة بايثون في عشر دقائق",
+   "name": "ما هو MCP؟ وكيف تبنون خادم MCP بلغة بايثون في عشر دقائق",
+   "description": "ابنوا خادم MCP بلغة بايثون وبالحزمة الرسمية: ثلاث أدوات في نحو ثلاثين سطراً، وعميل اختبار، والكود الكامل، والخطأ الذي يجب تجنّبه مع stdio.",
+   "url": "https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server-ar.html",
+   "inLanguage": "ar",
+   "isAccessibleForFree": true,
+   "learningResourceType": "Lesson",
+   "teaches": [
+    "ما هو MCP (بروتوكول سياق النماذج): معيار مفتوح يتيح لمساعد الذكاء الاصطناعي أن يتصل بأدوات وبيانات خارج نفسه.",
+    "كيف تجهّزون مشروع بايثون نظيفاً وتثبّتون الحزمة الرسمية.",
+    "كيف تكتبون خادماً بثلاث أدوات: greet وadd وcurrent_time.",
+    "كيف تختبرونه بعميل يتصل به ويعرض أدواته ويستدعي كل واحدة منها."
+   ],
+   "datePublished": "2026-12-28",
+   "dateModified": "2026-12-28",
+   "image": "https://i.ytimg.com/vi/rJ5SpJd7m5M/hqdefault.jpg",
+   "author": {
+    "@type": "Person",
+    "name": "د. باسل مقابلة",
+    "jobTitle": "محاضر أول في الحوسبة",
+    "affiliation": {
+     "@type": "CollegeOrUniversity",
+     "name": "Technological University Dublin"
+    },
+    "url": "https://www.youtube.com/@LearnAgenticAI-Baz"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Agentic AI",
+    "url": "https://www.youtube.com/@LearnAgenticAI-Baz"
+   },
+   "video": {
+    "@id": "https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server-ar.html#video"
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server-ar.html#video",
+   "name": "كيف تبني خادم MCP في عشر دقائق",
+   "description": "ابنوا خادم MCP بلغة بايثون وبالحزمة الرسمية: ثلاث أدوات في نحو ثلاثين سطراً، وعميل اختبار، والكود الكامل، والخطأ الذي يجب تجنّبه مع stdio.",
+   "thumbnailUrl": "https://i.ytimg.com/vi/rJ5SpJd7m5M/hqdefault.jpg",
+   "uploadDate": "2026-12-24T00:58:16Z",
+   "duration": "PT11M54S",
+   "inLanguage": "ar",
+   "url": "https://www.youtube.com/watch?v=rJ5SpJd7m5M",
+   "embedUrl": "https://www.youtube.com/embed/rJ5SpJd7m5M"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server-ar.html#faq",
+   "inLanguage": "ar",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "ما هو MCP server؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "برنامج صغير يقدّم أدوات أو بيانات لمساعد الذكاء الاصطناعي عبر بروتوكول سياق النماذج (Model Context Protocol). يستطيع المساعد أن يعرض هذه الأدوات وأن يستدعيها."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ما الفرق بين وكيل الذكاء الاصطناعي و MCP؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "الوكيل نموذج يعمل نحو هدف ويستعمل أدوات. أما MCP فهو طريقة موحّدة لوصل هذه الأدوات. ويمكن لوكيل واحد أن يستعمل عدة خوادم MCP."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "هل بناء خادم MCP مجاني؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "نعم. كود هذا الدرس يعمل على جهازكم ببايثون وبالحزمة الرسمية المجانية."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "لماذا لا يتصل خادم MCP؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ابحثوا أولاً عن print() في خادم stdio، فأي نص زائد على المخرج القياسي قد يفسد الرسائل. ثم تأكدوا أن العميل يشغّل الخادم من بيئة بايثون نفسها التي ثبّتّم فيها mcp."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "دروس Agentic AI",
+     "item": "https://kafoai-com.github.io/agenticAI/index-ar.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ما هو MCP؟ وكيف تبنون خادم MCP بلغة بايثون في عشر دقائق",
+     "item": "https://kafoai-com.github.io/agenticAI/mcp/how-to-build-an-mcp-server-ar.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+:root{--bg:#0b1220;--card:#121c31;--line:#2a3a5f;--text:#f3efe6;--soft:#b4c2dd;--gold:#e8c574}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic","Geeza Pro",Tahoma,sans-serif}
+[dir=rtl] body{line-height:1.95}
+main,header,footer{max-width:800px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;gap:16px;padding-top:20px;padding-bottom:20px}
+a{color:var(--gold)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1{font-size:clamp(1.65rem,5vw,2.3rem);line-height:1.3;margin:.3em 0 .5em;text-wrap:balance}
+h2{font-size:1.35rem;color:var(--gold);margin:2em 0 .6em}
+h3{font-size:1.05rem;margin:1.4em 0 .4em}
+.crumb,.meta,.soft{color:var(--soft);font-size:.95rem}
+.answer,.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px}
+.answer h2{margin:0 0 .3em;font-size:1.1rem}.answer p,.note p{margin:0}
+.player{aspect-ratio:16/9;margin:24px 0 8px}.player.tall{aspect-ratio:9/16;max-width:320px;margin-inline:auto}
+.player iframe{width:100%;height:100%;border:0;border-radius:12px;background:#000}
+li{margin:.35em 0}
+.block{position:relative;margin:.4em 0 1.2em}
+pre{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:52px 18px 18px;overflow-x:auto;font:.95rem/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+pre.prompt{white-space:pre-wrap;font:inherit}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.93em;overflow-wrap:anywhere}
+button{position:absolute;top:8px;inset-inline-end:8px;min-height:36px;padding:4px 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:.9rem;cursor:pointer}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:520px}
+th,td{text-align:start;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}th{color:var(--gold)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:12px 0}.card h3{margin:0 0 .3em}.card p{margin:.2em 0}
+footer{margin-top:56px;padding-top:20px;padding-bottom:40px;border-top:1px solid var(--line);color:var(--soft);font-size:.95rem}
+</style>
+</head>
+
+<body>
+<header><a href="../index-ar.html">دروس Agentic AI</a><a href="../mcp/how-to-build-an-mcp-server.html" hreflang="en" lang="en">English</a></header>
+<main>
+<p class="crumb"><a href="../index-ar.html#mcp">بروتوكول MCP</a></p>
+<h1>ما هو MCP؟ وكيف تبنون خادم MCP بلغة بايثون في عشر دقائق</h1>
+<div class="answer"><h2>الجواب باختصار</h2><p>ثبّتوا حزمة MCP الرسمية لبايثون، وأنشئوا خادماً بـ FastMCP، وضعوا <code dir="ltr">@mcp.tool()</code> فوق دالة بايثون عادية، ثم شغّلوه عبر stdio. المثال الكامل في الأسفل فيه ثلاث أدوات في نحو ثلاثين سطراً، ومعه عميل اختبار يثبت أنه يعمل.</p></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/rJ5SpJd7m5M" title="كيف تبني خادم MCP في عشر دقائق" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+<p class="meta"><a href="https://www.youtube.com/watch?v=rJ5SpJd7m5M">شاهدوا على يوتيوب</a> · 11:54</p>
+<h2>ماذا ستتعلمون</h2>
+<ul>
+<li>ما هو MCP (بروتوكول سياق النماذج): معيار مفتوح يتيح لمساعد الذكاء الاصطناعي أن يتصل بأدوات وبيانات خارج نفسه.</li>
+<li>كيف تجهّزون مشروع بايثون نظيفاً وتثبّتون الحزمة الرسمية.</li>
+<li>كيف تكتبون خادماً بثلاث أدوات: <code>greet</code> و<code>add</code> و<code>current_time</code>.</li>
+<li>كيف تختبرونه بعميل يتصل به ويعرض أدواته ويستدعي كل واحدة منها.</li>
+</ul>
+<h2>الخطوات</h2>
+<ol>
+<li><strong>جهّزوا المشروع.</strong> انسخوا كود المثال، وأنشئوا بيئة افتراضية، وثبّتوا الحزمة. الأوامر في الأسفل.</li>
+<li><strong>أنشئوا الخادم.</strong> السطر <code dir="ltr">FastMCP("my-first-server")</code> يعطي الخادم الاسم الذي يراه العميل.</li>
+<li><strong>أضيفوا الأدوات.</strong> كل أداة دالة بايثون فوقها <code dir="ltr">@mcp.tool()</code>. وأنواع المتغيرات ووصف الدالة تشرح للمساعد كيف يستعملها.</li>
+<li><strong>شغّلوه عبر stdio.</strong> السطر <code dir="ltr">mcp.run(transport="stdio")</code> هو الخيار المعتاد لأداة تعمل على جهازكم.</li>
+<li><strong>اختبروه.</strong> شغّلوا <code dir="ltr">python test_client.py</code>. يتصل العميل بالخادم، ويعرض ثلاث أدوات، ويستدعي كل واحدة منها.</li>
+</ol>
+<h2>الكود</h2>
+<h3>التجهيز والاختبار</h3>
+<div class="block" dir="ltr"><button type="button" data-done="تم النسخ">نسخ</button><pre class="code">git clone https://github.com/baz2024/mcp-server-demo
+cd mcp-server-demo
+python3 -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install &quot;mcp&lt;2&quot;
+python test_client.py</pre></div>
+<h3>ملف server.py</h3>
+<div class="block" dir="ltr"><button type="button" data-done="تم النسخ">نسخ</button><pre class="code">from datetime import datetime
+
+from mcp.server.fastmcp import FastMCP
+
+mcp = FastMCP(&quot;my-first-server&quot;)
+
+
+@mcp.tool()
+def greet(name: str) -&gt; str:
+    &quot;&quot;&quot;Say hello to someone by name.&quot;&quot;&quot;
+    return f&quot;Hello, {name}! Welcome to the world of MCP.&quot;
+
+
+@mcp.tool()
+def add(a: int, b: int) -&gt; int:
+    &quot;&quot;&quot;Add two numbers together.&quot;&quot;&quot;
+    return a + b
+
+
+@mcp.tool()
+def current_time() -&gt; str:
+    &quot;&quot;&quot;Get the current date and time on this computer.&quot;&quot;&quot;
+    return datetime.now().strftime(&quot;%A %d %B %Y, %H:%M:%S&quot;)
+
+
+if __name__ == &quot;__main__&quot;:
+    mcp.run(transport=&quot;stdio&quot;)</pre></div>
+<h2>تنبيه</h2>
+<div class="note"><p><strong>لا تطبعوا شيئاً على المخرج القياسي (stdout) في خادم stdio.</strong> الخادم يستعمل هذا المخرج ليتحدث مع العميل، وأي <code dir="ltr">print()</code> زائدة قد تقطع الاتصال. اكتبوا السجلات على stderr بدلاً منه. وهذا التحذير موجود أيضاً في <a href="https://modelcontextprotocol.io/docs/develop/build-server">دليل MCP الرسمي</a>. يستعمل الدرس الإصدار الأول من الحزمة (<code dir="ltr">mcp&lt;2</code>) لأن الإصدار الثاني غيّر اسم FastMCP. والدليل الرسمي يستعمل الآن الإصدار الثاني، فالكود فيه مختلف قليلاً.</p></div>
+<h2>أسئلة وأجوبة</h2>
+<h3>ما هو MCP server؟</h3>
+<p>برنامج صغير يقدّم أدوات أو بيانات لمساعد الذكاء الاصطناعي عبر بروتوكول سياق النماذج (Model Context Protocol). يستطيع المساعد أن يعرض هذه الأدوات وأن يستدعيها.</p>
+<h3>ما الفرق بين وكيل الذكاء الاصطناعي و MCP؟</h3>
+<p>الوكيل نموذج يعمل نحو هدف ويستعمل أدوات. أما MCP فهو طريقة موحّدة لوصل هذه الأدوات. ويمكن لوكيل واحد أن يستعمل عدة خوادم MCP.</p>
+<h3>هل بناء خادم MCP مجاني؟</h3>
+<p>نعم. كود هذا الدرس يعمل على جهازكم ببايثون وبالحزمة الرسمية المجانية.</p>
+<h3>لماذا لا يتصل خادم MCP؟</h3>
+<p>ابحثوا أولاً عن <code dir="ltr">print()</code> في خادم stdio، فأي نص زائد على المخرج القياسي قد يفسد الرسائل. ثم تأكدوا أن العميل يشغّل الخادم من بيئة بايثون نفسها التي ثبّتّم فيها <code>mcp</code>.</p>
+<h2>المصادر والروابط</h2>
+<ul>
+<li><a href="https://github.com/baz2024/mcp-server-demo">الكود الكامل على GitHub</a></li>
+<li><a href="https://modelcontextprotocol.io/docs/develop/build-server">دليل MCP الرسمي لبناء خادم (بالإنجليزية)</a></li>
+</ul>
+<h2>عن هذا الدرس</h2>
+<p>هذا درس مستقل. شُغّل كود المثال مرة أخرى يوم 28 ديسمبر 2026 بالإصدار 1.30.0 من حزمة MCP لبايثون: نجح الاتصال وأجابت الأدوات الثلاث.</p>
+<h2>دروس أخرى</h2>
+<ul>
+<li><a href="../employ-your-ai/can-an-ai-agent-lie-ar.html">هل يكذب وكيل الذكاء الاصطناعي؟ تجربة حقيقية وقاعدة تحميكم</a></li>
+<li><a href="../employ-your-ai/ai-agent-for-small-business-ar.html">ما هو وكيل الذكاء الاصطناعي؟ تجربة في مقهى بأربع مهام وأربعة أفخاخ</a></li>
+<li><a href="../ai-agent-tools/chatgpt-skydive-ar.html">كيف تستخدمون سكاي دايف (Skydive) في ChatGPT؟ شرح بالعربي خطوة بخطوة</a></li>
+</ul>
+</main>
+<footer>
+<p>د. باسل مقابلة، محاضر أول في الحوسبة، جامعة دبلن التقنية. <a href="https://www.youtube.com/@LearnAgenticAI-Baz">قناة Agentic AI على يوتيوب</a>.</p>
+<p>آخر تحديث: 28 ديسمبر 2026</p>
+</footer>
+<script>document.querySelectorAll('.block button').forEach(function(b){b.addEventListener('click',function(){
+var t=b.parentNode.querySelector('pre').textContent,l=b.textContent;
+navigator.clipboard.writeText(t).then(function(){b.textContent=b.dataset.done;setTimeout(function(){b.textContent=l},1600)})})});</script>
+</body>
+</html>
