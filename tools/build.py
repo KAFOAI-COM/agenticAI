@@ -17,6 +17,9 @@ from lessons import FOLDERS, LESSONS
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://kafoai-com.github.io/agenticAI/"  # change this if the site moves
 UPDATED = "2026-12-28"
+# Google Search Console ownership tag for the home pages. The matching file is
+# google917200b5af8c47d2.html in the root. Keep both, or Google drops the verification.
+GOOGLE_VERIFICATION = "v9fUijLBt_KIkuDoVSIpeOVAk5k5DiW9aT2PvotSc_4"
 CHANNEL = "https://www.youtube.com/@LearnAgenticAI-Baz"
 
 UI = {
@@ -115,15 +118,16 @@ def json_ld(graph):
     return '<script type="application/ld+json">\n' + data.replace("</", "<\\/") + "\n</script>"
 
 
-def head(lang, title, description, url, alternates, graph, image=None):
+def head(lang, title, description, url, alternates, graph, image=None, home=False):
     ui = UI[lang]
     links = "\n".join(f'<link rel="alternate" hreflang="{code}" href="{href}">' for code, href in alternates)
     picture = f'\n<meta property="og:image" content="{image}">' if image else ""
+    verify = f'\n<meta name="google-site-verification" content="{GOOGLE_VERIFICATION}">' if home else ""
     return f"""<!DOCTYPE html>
 <html lang="{lang}" dir="{ui['dir']}">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">{verify}
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{url}">
@@ -302,7 +306,7 @@ def home_page(lang):
             ],
         },
     ]
-    out = [head(lang, ui["home_title"], ui["home_desc"], url, alternates_for(home_url("en"), home_url("ar")), graph)]
+    out = [head(lang, ui["home_title"], ui["home_desc"], url, alternates_for(home_url("en"), home_url("ar")), graph, home=True)]
     out.append(f"""<body>
 <header><span>{esc(ui['site'])}</span><a href="{UI[other]['home']}" hreflang="{other}" lang="{other}">{ui['other']}</a></header>
 <main>
